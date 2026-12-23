@@ -24,6 +24,7 @@ I enjoy engineering the complete path from an idea to a working product: underst
 - **Currently building with:** Java, Spring Boot, React, PostgreSQL, Redis and REST APIs.
 - **Engineering interests:** Backend architecture, authentication and authorization, database design, caching, API reliability, and AI-enabled products.
 - **Problem solving:** Practising DSA across LeetCode, Codeforces and GeeksforGeeks.
+- **AI-assisted development:** Used Claude Code, OpenAI Codex, ZCode and Google Antigravity during project development, with AI assistance supporting code exploration and implementation while I remained responsible for reviewing and integrating changes.
 
 ---
 
@@ -103,6 +104,14 @@ I enjoy engineering the complete path from an idea to a working product: underst
   <img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark&perline=8" alt="Git, GitHub, IntelliJ IDEA and Visual Studio Code logos" />
 </p>
 
+<p align="center"><b>AI DEVELOPMENT TOOLS</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-242424?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-242424?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/ZCode-242424?style=for-the-badge&logoColor=FFFFFF" alt="ZCode" />
+  <img src="https://img.shields.io/badge/Google_Antigravity-242424?style=for-the-badge&logo=google&logoColor=FFFFFF" alt="Google Antigravity" />
+</p>
+
 | Domain | Tools & technologies |
 |:--|:--|
 | **Languages** | C++, Java, JavaScript, SQL |
@@ -110,6 +119,7 @@ I enjoy engineering the complete path from an idea to a working product: underst
 | **Frontend** | React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap |
 | **Databases & caching** | PostgreSQL, MongoDB, MySQL, Redis Cloud |
 | **AI & integrations** | Google Gemini Vision, Stability AI, Cloudinary, Google OAuth 2.0 |
+| **AI-assisted development tools** | Claude Code, OpenAI Codex, ZCode, Google Antigravity |
 | **Testing & tools** | JUnit 5, Mockito, Postman, Git, GitHub, IntelliJ IDEA, VS Code |
 | **Computer science** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
