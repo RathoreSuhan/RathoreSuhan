@@ -1,11 +1,15 @@
 <!--
-  GitHub Profile README — RathoreSuhan
-  Visual identity: Midnight / Electric Teal / Warm Gold
-  Keep platform stats dynamic; update resume-based achievements when they change.
+  GitHub profile README for RathoreSuhan
+  Visual direction: graphite + amber / engineering notebook.
+  Replace or remove any section as your projects and goals evolve.
 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,55:172C3A,100:0D3B3E&height=210&section=header&text=SUHAN%20KUMAR%20SINGH&fontSize=42&fontColor=F4F7FA&fontAlignY=39&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20BACKEND%20%26%20FULL-STACK%20%20%E2%80%A2%20%20APPLIED%20AI&descSize=14&descColor=9EDBD2&descAlignY=63&animation=fadeIn" alt="Suhan Kumar Singh — Software Engineering, Backend, Full Stack and Applied AI" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1118,100:263445&height=190&section=header&text=SUHAN%20KUMAR%20SINGH&fontSize=40&fontColor=F2C36B&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20FULL-STACK%20%2F%20APPLIED%20AI&descSize=14&descColor=D8E0E8&descAlignY=60&animation=fadeIn"
+    width="100%"
+    alt="Suhan Kumar Singh — Software Engineering, Full Stack and Applied AI"
+  />
   <p><i>Computer Science undergraduate · Chandigarh University · 2023–2027</i></p>
 </div>
 
