@@ -6,14 +6,6 @@
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,55:172C3A,100:0D3B3E&height=210&section=header&text=SUHAN%20KUMAR%20SINGH&fontSize=42&fontColor=F4F7FA&fontAlignY=39&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20BACKEND%20%26%20FULL-STACK%20%20%E2%80%A2%20%20APPLIED%20AI&descSize=14&descColor=9EDBD2&descAlignY=63&animation=fadeIn" alt="Suhan Kumar Singh — Software Engineering, Backend, Full Stack and Applied AI" />
-  <h3>Building software that solves practical problems.</h3>
-  <p>
-    <a href="https://github.com/RathoreSuhan"><img src="https://img.shields.io/badge/GitHub-RathoreSuhan-18212F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="mailto:suhanrobust733@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20connect-18212F?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-    <a href="https://leetcode.com/u/SuhanKumarSingh/"><img src="https://img.shields.io/badge/LeetCode-SuhanKumarSingh-18212F?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-    <a href="https://codeforces.com/profile/suhanrobust733"><img src="https://img.shields.io/badge/Codeforces-suhanrobust733-18212F?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" /></a>
-    <a href="https://codolio.com/profile/RathoreSuhan"><img src="https://img.shields.io/badge/Codolio-Developer%20Portfolio-18212F?style=for-the-badge&logo=code&logoColor=9EDBD2" alt="Codolio" /></a>
-  </p>
   <p><i>Computer Science undergraduate · Chandigarh University · 2023–2027</i></p>
 </div>
 
@@ -71,7 +63,8 @@ I enjoy engineering the complete path from an idea to a working product: underst
       <p><b>Stack</b><br/>Java 21 · Spring Boot · Spring Security · JWT · MongoDB Atlas · React · Tailwind CSS · Stability AI · OpenFeign · REST APIs</p>
       <p>
         <a href="https://www.freeghibhiai.tech/"><b>↗ Live application</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/RathoreSuhan/Ghibli-AI-Art-Generator-Backend">Backend source</a>
+        <a href="https://github.com/RathoreSuhan/Ghibli-AI-Art-Generator-Backend">Backend source</a> &nbsp;·&nbsp;
+        <a href="https://github.com/RathoreSuhan/Ghibli-AI-Art-Generator-Frontend">Frontend source</a>
       </p>
     </td>
   </tr>
@@ -145,6 +138,7 @@ I enjoy engineering the complete path from an idea to a working product: underst
 I'm always interested in thoughtful engineering discussions, collaborative projects, and opportunities to build useful software.
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/suhansingh/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-18212F?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn profile" /></a>
   <a href="mailto:suhanrobust733@gmail.com"><img src="https://img.shields.io/badge/EMAIL-suhanrobust733%40gmail.com-18212F?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Suhan" /></a>
   <a href="https://github.com/RathoreSuhan"><img src="https://img.shields.io/badge/GITHUB-RathoreSuhan-18212F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://leetcode.com/u/SuhanKumarSingh/"><img src="https://img.shields.io/badge/LEETCODE-Profile-18212F?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode profile" /></a>
