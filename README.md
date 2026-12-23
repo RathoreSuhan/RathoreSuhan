@@ -76,7 +76,32 @@ I enjoy engineering the complete path from an idea to a working product: underst
 
 ---
 
-## `03 / ENGINEERING TOOLKIT`
+## `03 / ENGINEERING TOOLKIT` — Technologies behind the builds
+
+<p align="center"><b>LANGUAGES</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js&theme=dark&perline=8" alt="C++, Java and JavaScript logos" />
+</p>
+
+<p align="center"><b>BACKEND & API DEVELOPMENT</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,postman&theme=dark&perline=8" alt="Spring, Hibernate, Maven and Postman logos" />
+</p>
+
+<p align="center"><b>FRONTEND DEVELOPMENT</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap&theme=dark&perline=8" alt="React, HTML, CSS, Tailwind CSS and Bootstrap logos" />
+</p>
+
+<p align="center"><b>DATABASES & CACHING</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark&perline=8" alt="PostgreSQL, MongoDB, MySQL and Redis logos" />
+</p>
+
+<p align="center"><b>DEVELOPER TOOLS</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark&perline=8" alt="Git, GitHub, IntelliJ IDEA and Visual Studio Code logos" />
+</p>
 
 | Domain | Tools & technologies |
 |:--|:--|
