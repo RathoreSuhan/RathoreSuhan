@@ -114,14 +114,13 @@ I enjoy engineering the complete path from an idea to a working product: underst
 ### Clean Bharat — report → validate → cleanup → approve
 
 ```mermaid
-flowchart TB
+flowchart LR
     UI["React client<br/>Citizen · Cleaner · Municipal · Admin"] --> SEC["JWT auth + RBAC<br/>email OTP · Google OAuth 2.0"]
-    SEC --> FLOW["Report → municipal assignment → cleaner execution → cleanup proof → approval"]
+    SEC --> FLOW["Report → assignment<br/>→ cleanup → approval"]
     FLOW --> PG[("PostgreSQL<br/>transactional workflows")]
-    FLOW --> REDIS[("Redis Cloud<br/>cache + API rate limiting")]
-    FLOW --> AI["Gemini Vision via OpenFeign<br/>garbage-image + cleanup validation"]
+    FLOW --> REDIS[("Redis Cloud<br/>cache + rate limiting")]
+    FLOW --> AI["Gemini Vision<br/>via OpenFeign"]
     AI --> CLOUD["Cloudinary<br/>image storage"]
-    FLOW --> UI
 ```
 
 > **Design note:** Gemini Vision validates report images and cleanup evidence; municipal authorities retain the final completion approval.
@@ -134,14 +133,11 @@ flowchart TB
 ### GhibliAI — prompt → generate → persist
 
 ```mermaid
-flowchart TB
+flowchart LR
     UI["React + Tailwind CSS UI<br/>text-to-image · image-to-image"] --> API["Spring Boot REST API<br/>stateless JWT auth"]
     API --> FEIGN["OpenFeign<br/>Stability AI client"]
     FEIGN --> STABILITY["Stability AI APIs"]
-    STABILITY --> API
     API --> MONGO[("MongoDB Atlas<br/>accounts · image metadata · history")]
-    MONGO --> API
-    API --> UI
 ```
 
 > **Design note:** owner-scoped history isolates each user's generated content and persists across page navigation and revisit sessions.
@@ -257,10 +253,10 @@ flowchart TB
 ## `06 / GITHUB ACTIVITY`
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RathoreSuhan&show_icons=true&hide_border=true&bg_color=101827&title_color=9EDBD2&icon_color=F2C36B&text_color=E5EDF5&rank_icon=github" alt="GitHub contribution and repository statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RathoreSuhan&layout=compact&hide_border=true&bg_color=101827&title_color=9EDBD2&text_color=E5EDF5&langs_count=8" alt="Most used programming languages on GitHub" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=RathoreSuhan&show_icons=true&hide_border=true&bg_color=101827&title_color=9EDBD2&icon_color=F2C36B&text_color=E5EDF5&rank_icon=github" alt="GitHub contribution and repository statistics" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RathoreSuhan&layout=compact&hide_border=true&bg_color=101827&title_color=9EDBD2&text_color=E5EDF5&langs_count=8" alt="Most used programming languages on GitHub" />
   <br/>
-  <img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=RathoreSuhan&hide_border=true&background=101827&ring=9EDBD2&fire=F2C36B&currStreakLabel=9EDBD2&sideLabels=E5EDF5&dates=9AA8B8" alt="GitHub contribution streak" />
+  <img width="96%" src="https://github-readme-streak-stats-eight.vercel.app/?user=RathoreSuhan&hide_border=true&background=101827&ring=9EDBD2&fire=F2C36B&currStreakLabel=9EDBD2&sideLabels=E5EDF5&sideNums=E5EDF5&currStreakNum=E5EDF5&dates=9AA8B8" alt="GitHub contribution streak" />
 </div>
 
 ### Contribution graph
