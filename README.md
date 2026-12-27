@@ -10,14 +10,31 @@
     width="100%"
     alt="Suhan Kumar Singh — Software Engineering, Full Stack and Applied AI"
   />
-  <p><i>Computer Science undergraduate · Chandigarh University · 2023–2027</i></p>
 </div>
+
+<p align="center">
+  <sub>
+    <b>DOSSIER INDEX</b> &nbsp;·&nbsp;
+    <a href="#sec-01">01 Profile</a> ·
+    <a href="#sec-02">02 Featured Work</a> ·
+    <a href="#sec-02-5">02.5 Under the Hood</a> ·
+    <a href="#sec-03">03 Toolkit</a> ·
+    <a href="#sec-04">04 Problem Solving</a> ·
+    <a href="#sec-05">05 Milestones</a> ·
+    <a href="#sec-06">06 GitHub Activity</a> ·
+    <a href="#sec-07">07 Connect</a> ·
+    <a href="#sec-08">08 Now &amp; Next</a> ·
+    <a href="#sec-09">09 Colophon</a>
+  </sub>
+</p>
 
 ---
 
+<a id="sec-01"></a>
+
 ## `01 / PROFILE` — Engineer's mindset
 
-I'm a Computer Science undergraduate at **Chandigarh University**, focused on **Java backend engineering, full-stack application development, and practical AI integrations**.
+I'm a Computer Science undergraduate, focused on **Java backend engineering, full-stack application development, and practical AI integrations**.
 
 I enjoy engineering the complete path from an idea to a working product: understanding the problem, designing REST APIs and data models, implementing secure workflows, integrating external services, testing edge cases, and deploying the application.
 
@@ -26,7 +43,20 @@ I enjoy engineering the complete path from an idea to a working product: underst
 - **Problem solving:** Practising DSA across LeetCode, Codeforces and GeeksforGeeks.
 - **AI-assisted development:** Used Claude Code, OpenAI Codex, ZCode and Google Antigravity during project development for codebase exploration, implementation support, debugging, refactoring and development workflows, while reviewing and validating the resulting code.
 
+### How I engineer
+
+| Principle | In practice |
+|:--|:--|
+| **Design for clarity** | SOLID principles, Clean Code, layered architecture and reusable services. |
+| **Make workflows reliable** | Transactional workflows, structured error handling, and JUnit 5 + Mockito tests. |
+| **Secure by default** | JWT authentication, email OTP verification, Google OAuth 2.0 and role-based access control. |
+| **Optimize where it matters** | Database optimization, Redis Cloud caching for read-heavy data, and API rate limiting for abuse protection. |
+
+**Working style:** self-driven team player familiar with Agile/SDLC, focused on building scalable and reliable software.
+
 ---
+
+<a id="sec-02"></a>
 
 ## `02 / FEATURED WORK` — From idea to deployment
 
@@ -77,6 +107,62 @@ I enjoy engineering the complete path from an idea to a working product: underst
 
 ---
 
+<a id="sec-02-5"></a>
+
+## `02.5 / UNDER THE HOOD` — Architecture & design notes
+
+### Clean Bharat — report → validate → cleanup → approve
+
+```mermaid
+flowchart TB
+    UI["React client<br/>Citizen · Cleaner · Municipal · Admin"] --> SEC["JWT auth + RBAC<br/>email OTP · Google OAuth 2.0"]
+    SEC --> FLOW["Report → municipal assignment → cleaner execution → cleanup proof → approval"]
+    FLOW --> PG[("PostgreSQL<br/>transactional workflows")]
+    FLOW --> REDIS[("Redis Cloud<br/>cache + API rate limiting")]
+    FLOW --> AI["Gemini Vision via OpenFeign<br/>garbage-image + cleanup validation"]
+    AI --> CLOUD["Cloudinary<br/>image storage"]
+    FLOW --> UI
+```
+
+> **Design note:** Gemini Vision validates report images and cleanup evidence; municipal authorities retain the final completion approval.
+
+- **Layered backend:** SOLID principles, Clean Code, layered architecture, reusable services and transactional workflows.
+- **Read path & abuse protection:** Redis Cloud caching for read-heavy data and distributed API rate limiting.
+- **Coverage:** JUnit 5 + Mockito tests over PostgreSQL-backed workflows.
+- **Surface area:** citizen reports, municipal assignment, cleaner lifecycle, admin portal, analytics dashboard, public feed, voting, comments, leaderboards, rewards and badges.
+
+### GhibliAI — prompt → generate → persist
+
+```mermaid
+flowchart TB
+    UI["React + Tailwind CSS UI<br/>text-to-image · image-to-image"] --> API["Spring Boot REST API<br/>stateless JWT auth"]
+    API --> FEIGN["OpenFeign<br/>Stability AI client"]
+    FEIGN --> STABILITY["Stability AI APIs"]
+    STABILITY --> API
+    API --> MONGO[("MongoDB Atlas<br/>accounts · image metadata · history")]
+    MONGO --> API
+    API --> UI
+```
+
+> **Design note:** owner-scoped history isolates each user's generated content and persists across page navigation and revisit sessions.
+
+- **Secure access:** login/signup with stateless JWT authentication.
+- **Integration discipline:** OpenFeign service communication with structured API error responses and explicit handling of upstream generation failures.
+- **Frontend craft:** responsive UI, reusable React components and optimized API communication.
+
+### Engineering decisions at a glance
+
+| Decision | Why it matters |
+|:--|:--|
+| **AI validation + human approval** | Automated image checks catch invalid submissions while municipal authorities keep the final call. |
+| **Redis cache + rate limiting** | Keeps read-heavy endpoints fast and protects the API from abuse. |
+| **Layered, transactional backend** | Keeps business rules testable, services reusable and multi-step workflows consistent. |
+| **Owner-scoped MongoDB history** | Keeps generated content isolated per user and persistent across visits. |
+
+---
+
+<a id="sec-03"></a>
+
 ## `03 / ENGINEERING TOOLKIT` — Technologies behind the builds
 
 <p align="center"><b>LANGUAGES</b></p>
@@ -122,8 +208,11 @@ I enjoy engineering the complete path from an idea to a working product: underst
 | **Testing & tools** | JUnit 5, Mockito, Postman, Git, GitHub, IntelliJ IDEA, VS Code |
 | **AI-assisted development** | Claude Code, OpenAI Codex, ZCode, Google Antigravity |
 | **Computer science** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+| **Engineering practices** | SOLID principles · Clean Code · layered architecture · reusable services · transactional workflows · database optimization · Agile/SDLC |
 
 ---
+
+<a id="sec-04"></a>
 
 ## `04 / PROBLEM SOLVING` — Consistency over shortcuts
 
@@ -150,16 +239,20 @@ I enjoy engineering the complete path from an idea to a working product: underst
 
 ---
 
+<a id="sec-05"></a>
+
 ## `05 / MILESTONES` — Learning backed by outcomes
 
 | Achievement | Result |
 |:--|:--|
 | **NPTEL · IIT Kharagpur — Cloud Computing** | Silver Elite · 77% · Top 5% nationwide |
-| **AMCAT · Chandigarh University** | 90th among 5,000+ students |
+| **AMCAT Assessment** | 90th among 5,000+ students |
 | **Microsoft Bhashini Hackathon 2024** | Led the team through the Ideation Round |
 | **Competitive programming** | 800+ problems solved across platforms |
 
 ---
+
+<a id="sec-06"></a>
 
 ## `06 / GITHUB ACTIVITY`
 
@@ -170,7 +263,24 @@ I enjoy engineering the complete path from an idea to a working product: underst
   <img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=RathoreSuhan&hide_border=true&background=101827&ring=9EDBD2&fire=F2C36B&currStreakLabel=9EDBD2&sideLabels=E5EDF5&dates=9AA8B8" alt="GitHub contribution streak" />
 </div>
 
+### Contribution graph
+
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=RathoreSuhan&bg_color=101827&color=E5EDF5&line=9EDBD2&point=F2C36B&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</div>
+
+### Repository map
+
+| Repository | What lives there |
+|:--|:--|
+| [`waste-management-backend`](https://github.com/RathoreSuhan/waste-management-backend) | Clean Bharat Spring Boot API — auth, RBAC, AI validation, Redis caching and rate limiting. |
+| [`waste-management-frontend`](https://github.com/RathoreSuhan/waste-management-frontend) | Clean Bharat React client for citizen, cleaner, municipal and admin workflows. |
+| [`Ghibli-AI-Art-Generator-Backend`](https://github.com/RathoreSuhan/Ghibli-AI-Art-Generator-Backend) | GhibliAI Spring Boot API — JWT auth, Stability AI integration and MongoDB history. |
+| [`Ghibli-AI-Art-Generator-Frontend`](https://github.com/RathoreSuhan/Ghibli-AI-Art-Generator-Frontend) | GhibliAI React + Tailwind CSS interface for text-to-image and image-to-image generation. |
+
 ---
+
+<a id="sec-07"></a>
 
 ## `07 / CONNECT`
 
@@ -184,6 +294,43 @@ I'm always interested in thoughtful engineering discussions, collaborative proje
   <a href="https://codeforces.com/profile/suhanrobust733"><img src="https://img.shields.io/badge/CODEFORCES-Profile-18212F?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces profile" /></a>
   <a href="https://codolio.com/profile/RathoreSuhan"><img src="https://img.shields.io/badge/CODOLIO-Portfolio-18212F?style=for-the-badge&logo=code&logoColor=9EDBD2" alt="Codolio portfolio" /></a>
 </div>
+
+### Ask me about
+
+Spring Boot & REST APIs · JWT / OAuth 2.0 / RBAC · Redis caching & rate limiting · Gemini Vision & Stability AI · React & Tailwind CSS · backend architecture.
+
+---
+
+<a id="sec-08"></a>
+
+## `08 / NOW & NEXT` — Current operating state
+
+```bash
+$ whoami
+Suhan Kumar Singh · backend & full-stack engineer
+
+$ cat now.txt
+building Clean Bharat + GhibliAI
+working with Java · Spring Boot · React · PostgreSQL · Redis
+focusing on scalable, reliable software and practical AI integrations
+
+$ cat next.txt
+seeking a Junior Software Engineer (Trainee) role
+open to collaborative projects and engineering conversations
+```
+
+---
+
+<a id="sec-09"></a>
+
+## `09 / COLOPHON` — How this dossier is built
+
+- **Design direction:** graphite + amber + mint · engineering dossier.
+- **Palette:** `#0B1118` graphite · `#263445` slate · `#F2C36B` amber · `#9EDBD2` mint.
+- **Built with:** Markdown · HTML tables · Shields.io · Skill Icons · GitHub Readme Stats · LeetCard · Codeforces Readme Stats · Mermaid.
+- **Last updated:** December 2026 · living document.
+
+---
 
 <div align="center">
   <br/>
